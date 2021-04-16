@@ -1,7 +1,5 @@
 Welcome to the pumla wiki!
 
-Welcome to the pumla wiki!
-
 v0.4 capabilities:
 
 Re-usable model element types: component, rectangle, node if name and alias are equal; also every other when both name and alias are used
