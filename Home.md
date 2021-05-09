@@ -1,5 +1,10 @@
 Welcome to the pumla wiki!
 
+v0.5 additional capabilities:
+* re-usable model elements for dynamic behavior description: sequences and state machines.
+* more convenience functions for putting elements onto a diagram, e.g. depending on their stereotypes.
+* additional templates for relations and connections
+
 v0.4 capabilities:
 
 * Re-usable model element types: component, rectangle, node if name and alias are equal; also every other when both name and alias are used
