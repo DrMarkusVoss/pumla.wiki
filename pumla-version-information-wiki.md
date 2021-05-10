@@ -3,6 +3,7 @@ Welcome to the pumla wiki!
 v0.5 additional capabilities:
 * re-usable model elements for dynamic behavior description: sequences and state machines.
 * more convenience functions for putting elements onto a diagram, e.g. depending on their stereotypes.
+* allow better "bridging"/mixing of static and dynamic elements, e.g. state or sequence diagram on deployment diagram.
 * additional templates for relations and connections
 
 v0.4 capabilities:
