@@ -1,5 +1,35 @@
 Welcome to the pumla wiki!
 
+Upcoming version roadmap:
+
+v1.0 full productive version
+* First "non-beta" Release
+* stable version for defined configurations (Mac, Linux and PlantUML)
+
+v0.9 second beta - integrated feedback/problem ticket resolutions from the first beta round.
+* hardened API
+* hardened installation/setup procedure
+* polished documentation (completly consistent in itself over examples and documents)
+* second official "Release"
+
+v0.8 first beta - hardening of the API
+* an installation system for Linux, Mac
+* open up the ticket system for the public
+* collaboration model defined: how can others contribute or participate
+* communicate / disseminate pumla to the world
+* first official "Release"
+
+v0.7 additional capabilities:
+* lightweight variant management concept
+  * model the variance in a pumla-re-usable way (with PlantUML and pumla syntax)
+  * use model configurations to create variants of (PlantUML) diagrams
+
+v0.6 additional capabilities:
+* refactored "tagged values" allowing to put elements depending on their tags and values
+* convenience macros to put "functional chains" with one command on a diagram, considering the relations and/or connections of the model repository
+
+Done so far:
+
 v0.5 additional capabilities:
 * re-usable model elements for dynamic behavior description: sequences and state machines.
 * more convenience functions for putting elements onto a diagram, e.g. depending on their stereotypes.
