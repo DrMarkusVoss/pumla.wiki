@@ -22,6 +22,7 @@ v0.8 first beta - hardening of the API
 v0.7 additional capabilities:
 * FilterOut-macros, to remove elements of a certain type, stereotype or with a certain tag/value, in order to easily focus existing diagrams on dedicated aspects
 * rework of macro API: make the macro names consistent and more plausible
+* clearer concept for how to deal with "mixed diagrams": classes and deploy elements mixed, dynamic and static elements mixed
 * lightweight variant management concept
   * model the variance in a pumla-re-usable way (with PlantUML and pumla syntax)
   * use model configurations to create variants of (PlantUML) diagrams
