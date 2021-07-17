@@ -31,7 +31,7 @@ v0.7 additional capabilities:
 Done so far:
 
 v0.6 additional capabilities:
-* refactored "tagged values" allowing to put elements depending on their tags and values
+* refactored "tagged values" allowing to put elements depending on their tags and values; tagged values can also be assigned to connections and relations.
 * ~~convenience macros to put "functional chains" with one command on a diagram, considering the relations and/or connections of the model repository~~
   * Implemented as PlantUML macro, this functionality would consume to much PlantUML-compile-time, so that fast updates in an editor like Visual Studio Code or PyCharm could not be guaranteed and therefore the user experience would be bad. Therefore, this feature will be implemented in the pumla python command line tool. The addition of major functionality of the command line tool will be done after release 1.0, therefore I postpone this feature.
 
