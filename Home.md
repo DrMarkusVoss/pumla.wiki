@@ -21,12 +21,16 @@ v0.8 first beta - hardening of the API
 
 v0.7 additional capabilities:
 * FilterOut-macros, to remove elements of a certain type, stereotype or with a certain tag/value, in order to easily focus existing diagrams on dedicated aspects
+* FilterIn-macros, to keep elements of a certain type, stereotype or tag/value pair in a diagram and remove everything else
 * rework of macro API: make the macro names consistent and more plausible
 * error messages as notes
-* clearer concept for how to deal with "mixed diagrams": classes and deploy elements mixed, dynamic and static elements mixed
+* ~~clearer concept for how to deal with "mixed diagrams": classes and deploy elements mixed, dynamic and static elements mixed~~
+  * This point is hard to tackle. So far I did not find a convenient way to deal with the PlantUML limitations. I have found some ways to work around, but from user/API point of view, this is still not satisfying. But as I have no better solution at hand right now, I stay with the possibilities implemented so far by pumla, which is some specific macros to e.g. wrap classes in notes and the possibility to declare a diagram as a component or class diagram upfront.
 * lightweight variant management concept
-  * model the variance in a pumla-re-usable way (with PlantUML and pumla syntax)
-  * use model configurations to create variants of (PlantUML) diagrams
+  * ~~model the variance in a pumla-re-usable way (with PlantUML and pumla syntax)~~
+  * ~~use model configurations to create variants of (PlantUML) diagrams~~
+  * With the different ways to use tagged values and put elements onto a diagram considering the tagged values, and furthermore with the filter mechanisms that also allow to filter for tags and tag/value pairs, there is a lightweight way to handle and manage variance in your model repository.
+  * higher level concepts like a semantic implementation of feature trees and configurations go way beyond the re-use idea, and therefore will not be implemented in pumla. But maybe somewhen I will setup a separate project for the variant management aspect with feature trees, as an addition to PlantUML and pumla.
 
 
 Done so far:
