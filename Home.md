@@ -19,6 +19,9 @@ v0.8 first beta - hardening of the API
 * communicate / disseminate pumla to the world
 * first official "Release"
 
+
+Done so far:
+
 v0.7 additional capabilities:
 * FilterOut-macros, to remove elements of a certain type, stereotype or with a certain tag/value, in order to easily focus existing diagrams on dedicated aspects
 * FilterIn-macros, to keep elements of a certain type, stereotype or tag/value pair in a diagram and remove everything else
@@ -32,8 +35,6 @@ v0.7 additional capabilities:
   * With the different ways to use tagged values and put elements onto a diagram considering the tagged values, and furthermore with the filter mechanisms that also allow to filter for tags and tag/value pairs, there is a lightweight way to handle and manage variance in your model repository.
   * higher level concepts like a semantic implementation of feature trees and configurations go way beyond the re-use idea, and therefore will not be implemented in pumla. But maybe somewhen I will setup a separate project for the variant management aspect with feature trees, as an addition to PlantUML and pumla.
 
-
-Done so far:
 
 v0.6 additional capabilities:
 * refactored "tagged values" allowing to put elements depending on their tags and values; tagged values can also be assigned to connections and relations.
