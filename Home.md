@@ -13,10 +13,8 @@ v0.9 second beta - integrated feedback/problem ticket resolutions from the first
 * second official "Release"
 
 v0.8 first beta - hardening of the API
-* an installation system for Linux, Mac
+* an installation procedure documented for Linux, Mac
 * open up the ticket system for the public
-* collaboration model defined: how can others contribute or participate
-* communicate / disseminate pumla to the world
 * first official "Release"
 
 
