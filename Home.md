@@ -12,13 +12,12 @@ v0.9 second beta - integrated feedback/problem ticket resolutions from the first
 * polished documentation (completly consistent in itself over examples and documents)
 * second official "Release"
 
+Done so far:
+
 v0.8 first beta - hardening of the API
 * an installation procedure documented for Linux, Mac
 * open up the ticket system for the public
 * first official "Release"
-
-
-Done so far:
 
 v0.7 additional capabilities:
 * FilterOut-macros, to remove elements of a certain type, stereotype or with a certain tag/value, in order to easily focus existing diagrams on dedicated aspects
