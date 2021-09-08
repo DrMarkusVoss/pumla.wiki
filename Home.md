@@ -9,6 +9,12 @@ v1.0 full productive version
 v0.9 second beta - integrated feedback/problem ticket resolutions from the first beta round.
 * hardened API
 * hardened installation/setup procedure
+* command line tool with commands to output JSON format lists of
+  * elements
+  * relations
+  * connections
+* deployment of pumla CLI with pip
+* help integrated into pumla CLI
 * polished documentation (completly consistent in itself over examples and documents)
 * second official "Release"
 
