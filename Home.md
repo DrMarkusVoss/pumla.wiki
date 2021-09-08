@@ -5,6 +5,8 @@ Upcoming version roadmap:
 v1.0 full productive version
 * First "non-beta" Release
 * stable version for defined configurations (Mac, Linux and PlantUML)
+* "installation mechanism for PlantUML library" ==> download compatible PlantUML version and install it
+* triggering of the diagram rendering using an installed PlantUML library
 
 v0.9 second beta - integrated feedback/problem ticket resolutions from the first beta round.
 * hardened API
@@ -14,6 +16,7 @@ v0.9 second beta - integrated feedback/problem ticket resolutions from the first
   * relations
   * connections
 * deployment of pumla CLI with pip
+* deployment of pumla_macros / set up / initialize a pumla project and deal with the paths to the pumla_macros
 * help integrated into pumla CLI
 * polished documentation (completly consistent in itself over examples and documents)
 * second official "Release"
