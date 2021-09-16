@@ -39,7 +39,7 @@ v0.7 additional capabilities:
   * ~~model the variance in a pumla-re-usable way (with PlantUML and pumla syntax)~~
   * ~~use model configurations to create variants of (PlantUML) diagrams~~
   * With the different ways to use tagged values and put elements onto a diagram considering the tagged values, and furthermore with the filter mechanisms that also allow to filter for tags and tag/value pairs, there is a lightweight way to handle and manage variance in your model repository.
-  * higher level concepts like a semantic implementation of feature trees and configurations go way beyond the re-use idea, and therefore will not be implemented in pumla. But maybe somewhen I will setup a separate project for the variant management aspect with feature trees, as an addition to PlantUML and pumla.
+  * higher level concepts like a semantic implementation of feature trees and configurations go way beyond the re-use idea, and therefore will not be implemented in pumla. 
 
 
 v0.6 additional capabilities:
