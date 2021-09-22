@@ -19,14 +19,14 @@ v0.9 second beta - integrated feedback/problem ticket resolutions from the first
 * deployment of pumla_macros / set up / initialize a pumla project and deal with the paths to the pumla_macros
 * help integrated into pumla CLI
 * polished documentation (completly consistent in itself over examples and documents)
-* second official "Release"
+* second official "Beta Release"
 
 Done so far:
 
 v0.8 first beta - hardening of the API
 * an installation procedure documented for Linux, Mac
 * open up the ticket system for the public
-* first official "Release"
+* first official "Beta Release"
 
 v0.7 additional capabilities:
 * FilterOut-macros, to remove elements of a certain type, stereotype or with a certain tag/value, in order to easily focus existing diagrams on dedicated aspects
@@ -40,6 +40,7 @@ v0.7 additional capabilities:
   * ~~use model configurations to create variants of (PlantUML) diagrams~~
   * With the different ways to use tagged values and put elements onto a diagram considering the tagged values, and furthermore with the filter mechanisms that also allow to filter for tags and tag/value pairs, there is a lightweight way to handle and manage variance in your model repository.
   * higher level concepts like a semantic implementation of feature trees and configurations go way beyond the re-use idea, and therefore will not be implemented in pumla. 
+* "Test Release" (Alpha)
 
 
 v0.6 additional capabilities:
