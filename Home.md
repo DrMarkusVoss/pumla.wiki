@@ -9,6 +9,7 @@ v1.0 full productive version
 * triggering of the diagram rendering using an installed PlantUML library
 
 v0.9 second beta - integrated feedback/problem ticket resolutions from the first beta round.
+* C4 model support
 * hardened API
 * hardened installation/setup procedure
 * command line tool with commands to output JSON format lists of
