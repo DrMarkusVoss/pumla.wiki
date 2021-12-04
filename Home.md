@@ -8,6 +8,8 @@ v1.0 full productive version
 * "installation mechanism for PlantUML library" ==> download compatible PlantUML version and install it
 * triggering of the diagram rendering using an installed PlantUML library
 
+Done so far:
+
 v0.9 second beta - integrated feedback/problem ticket resolutions from the first beta round.
 * C4 model support
 * hardened API
@@ -21,8 +23,6 @@ v0.9 second beta - integrated feedback/problem ticket resolutions from the first
 * help integrated into pumla CLI
 * polished documentation (completly consistent in itself over examples and documents)
 * second official "Beta Release"
-
-Done so far:
 
 v0.8 first beta - hardening of the API
 * an installation procedure documented for Linux, Mac
