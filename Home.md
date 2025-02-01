@@ -2,13 +2,17 @@ Welcome to the pumla wiki!
 
 Upcoming version roadmap:
 
+Next up:
+* requirements as code with traceability views to architecture elements
+
+
+Done so far:
+
 v1.0 full productive version
 * First "non-beta" Release
 * stable version for defined configurations (Mac, Linux and PlantUML)
 * "installation mechanism for PlantUML library" ==> download compatible PlantUML version and install it
 * triggering of the diagram rendering using an installed PlantUML library
-
-Done so far:
 
 v0.9 second beta - integrated feedback/problem ticket resolutions from the first beta round.
 * C4 model support
