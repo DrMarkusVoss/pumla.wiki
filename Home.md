@@ -4,9 +4,18 @@ Upcoming version roadmap:
 
 Next up:
 * requirements as code with traceability views to architecture elements
+* structuring requirements, dealing with larger numbers of requirements
 
 
 Done so far:
+
+v1.1.0 Introduction of Requirements-as-code in pumla
+* requirements can be stored in YAML files across the git repo
+* blacklist mechanism also for YAML files
+* file markings to identify PUMLA requirements YAML files
+* putting requirements on diagrams
+* overview table for all requirements
+* creating a trace view for a dedicated requirement
 
 v1.0 full productive version
 * First "non-beta" Release
